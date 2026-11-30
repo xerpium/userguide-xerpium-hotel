@@ -5,7 +5,7 @@
 <link rel="icon" href="img/xerpium-logo.png">
 <link rel="stylesheet" href="assets/style.css"></head><body>
 <div class="wrap">
-<header class="hero"><div class="tx"><div class="eyebrow">Panduan Pengguna · Versi 3.4</div>
+<header class="hero"><div class="tx"><div class="eyebrow">Panduan Pengguna · Versi 3.5</div>
 <h1>Xerpium Hotel Management<br>Gran Malindo Hotel</h1>
 <p>Panduan lengkap dari awal sampai akhir: setup chart of accounts, pajak, dan produk; master data kamar dan harga; reservasi sampai check-out; housekeeping dan night audit; kasir restoran (POS) dengan tagihan ke kamar; cetak langsung lewat Print Direct; serta jurnal dan laporan.</p>
 <div class="meta"><span>Platform <b>Xerpium</b></span><span>Bab <b>37</b></span><span>Tanggal <b>27 November 2026</b></span></div></div>
@@ -106,11 +106,11 @@
 <p>Supaya tiap staf hanya melihat menu yang ia butuhkan, pilih <b>satu peran</b> di bagian <b>Hotel - Peran Departemen</b> pada form pengguna. Hak akses di bawahnya terisi otomatis.</p>
 <div class="tbl"><table><thead><tr><th>Peran</th><th>Menu yang terbuka</th><th>Bisa mengubah</th></tr></thead><tbody>
 <tr><td><b>Direktur / Manager Hotel</b></td><td>Semua aplikasi dengan hak Administrator/Manager: Hotel Management (General Manager), Accounting, Inventory, Purchase, Purchase Request, Point of Sale, Manufacturing, Sales, CRM, HR, Aset, dan lainnya</td><td>Semua data di aplikasi tersebut. Halaman <b>Settings</b> (user &amp; pengaturan sistem, termasuk Pengaturan Hotel) tetap di admin; centang <b>Administration: Settings</b> bila Direktur juga perlu</td></tr>
-<tr><td><b>Front Office</b></td><td>Semua menu Hotel Management (Front Desk, Operasional, Master Data, Channel Manager, Laporan termasuk Laporan Tamu Harian dan City Ledger), kecuali Konfigurasi hotel dan pengaturan OTA</td><td>Reservasi, check-in/out, folio, invoice, deposit, BEO (termasuk Approve), grup, night audit manual. <b>Tidak bisa menyetujui diskon</b>: diskon di bawah harga standar menunggu approval Supervisor / Direktur</td></tr>
+<tr><td><b>Front Office</b></td><td>Semua menu Hotel Management (Front Desk, Operasional, Master Data, Channel Manager, Laporan termasuk Laporan Tamu Harian dan City Ledger), kecuali Konfigurasi hotel dan pengaturan OTA</td><td>Reservasi, check-in/out, folio, invoice, deposit, BEO (termasuk Approve), grup, night audit manual, menambah/mengubah data tamu (kontak). <b>Tidak bisa menyetujui diskon</b>: diskon di bawah harga standar menunggu approval Supervisor / Direktur</td></tr>
 <tr><td><b>Housekeeping</b></td><td>Operasional › Housekeeping &amp; Maintenance; Front Desk › Tape Chart, Reservasi, Tiba Hari Ini, Check-Out Hari Ini, Laporan Tamu Asing (APOA); Laporan Tamu Harian; Purchase Requests</td><td>Housekeeping, Maintenance, Purchase Request. Front Desk <b>hanya lihat</b></td></tr>
 <tr><td><b>Engineering</b></td><td>Sama dengan Housekeeping</td><td>Sama dengan Housekeeping</td></tr>
 <tr><td><b>F&amp;B</b></td><td>Point of Sale, Inventory, Purchase Requests (tanpa menu Hotel)</td><td>Transaksi POS (termasuk tagihan ke folio kamar), stok, Purchase Request</td></tr>
-<tr><td><b>Accounting</b></td><td>Accounting (penuh), Inventory, Purchase Requests, semua menu Hotel Management</td><td>Akuntansi penuh dan penagihan hotel (invoice folio, deposit/pembayaran, komisi agen, invoice event BEO). Data hotel lain <b>hanya lihat</b></td></tr></tbody></table></div>
+<tr><td><b>Accounting</b></td><td>Accounting (penuh), Inventory, Purchase Requests, semua menu Hotel Management</td><td>Akuntansi penuh dan penagihan hotel (invoice folio, deposit/pembayaran, komisi agen, invoice event BEO), laporan keuangan <b>Consolidation Report</b> (Balance Sheet, Profit Loss, Closing Period). Data hotel lain <b>hanya lihat</b></td></tr></tbody></table></div>
 <div class="note info"><span>INFO</span><div>Pada peran yang <b>hanya lihat</b>, form reservasi terbuka tanpa tombol ubah (Konfirmasi, Check-In, Batalkan, dll.) dan perubahan ditolak sistem. Peran Front Office dan Accounting sudah termasuk hak <b>Invoicing</b>, jadi tombol <span class="btn">Catat Deposit</span> dan <span class="btn">Catat Pembayaran</span> langsung muncul.</div></div>
 <div class="note tip"><span>APPROVAL DISKON</span><div>Yang menyetujui diskon adalah pengguna dengan grup <b>Supervisor / Duty Manager</b> (peran Direktur sudah termasuk). Bila ada kepala FO / duty manager yang boleh menyetujui diskon, centang <b>Hotel Management: Supervisor / Duty Manager</b> di form penggunanya selain peran Front Office.</div></div>
 <h3>Memberi hak akses</h3>
@@ -753,7 +753,7 @@
 <div class="tbl"><table><thead><tr><th>Peran</th><th>Yang dilakukan</th></tr></thead><tbody>
 <tr><td><b>Requester</b> (kepala departemen)</td><td>Isi barang, jumlah (<b>Diminta</b>), dan <b>Lokasi Departemen</b> tujuan barang, lalu <span class="btn">Request approval</span>.</td></tr>
 <tr><td><b>Approval 1 &amp; Approval 2</b></td><td>Menyetujui jumlah yang diminta secara berurutan: <span class="btn">Approve 1</span> lalu <span class="btn">Approve 2</span>. Tidak perlu memikirkan stok.</td></tr>
-<tr><td><b>Purchasing</b></td><td><span class="btn">Proses Permintaan</span>: menentukan berapa diambil dari Store dan berapa dibeli. Tombol ini hanya terlihat oleh user Purchase.</td></tr>
+<tr><td><b>Purchasing</b></td><td><span class="btn">Proses Permintaan</span>: menentukan berapa diambil dari Store dan berapa dibeli. Tombol ini hanya terlihat oleh user Purchase. User Purchase melihat <b>semua</b> PR, termasuk bila ia juga anggota Purchase Request User (mis. staf F&amp;B yang merangkap Purchasing).</td></tr>
 <tr><td><b>Storekeeper</b></td><td>Menerima barang dari vendor di Store, menyiapkan barang, lalu <span class="btn">Validate</span> transfer ke departemen.</td></tr></tbody></table></div>
 <ol class="steps">
 <li><div><b>Requester membuat PR:</b> <span class="path">Purchase <i>›</i> Orders <i>›</i> Purchase Requests</span> › <span class="btn">New</span>. Isi <b>Approval 1</b> dan <b>Approval 2</b> (dua orang berbeda), <b>Lokasi Departemen</b> (mis. WH/Dapur), dan baris produk + jumlah › <span class="btn">Request approval</span>.</div></li>
