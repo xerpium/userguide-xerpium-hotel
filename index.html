@@ -5,7 +5,7 @@
 <link rel="icon" href="img/xerpium-logo.png">
 <link rel="stylesheet" href="assets/style.css"></head><body>
 <div class="wrap">
-<header class="hero"><div class="tx"><div class="eyebrow">Panduan Pengguna · Versi 3.1</div>
+<header class="hero"><div class="tx"><div class="eyebrow">Panduan Pengguna · Versi 3.2</div>
 <h1>Xerpium Hotel Management<br>Gran Malindo Hotel</h1>
 <p>Panduan lengkap dari awal sampai akhir: setup chart of accounts, pajak, dan produk; master data kamar dan harga; reservasi sampai check-out; housekeeping dan night audit; kasir restoran (POS) dengan tagihan ke kamar; cetak langsung lewat Print Direct; serta jurnal dan laporan.</p>
 <div class="meta"><span>Platform <b>Xerpium</b></span><span>Bab <b>37</b></span><span>Tanggal <b>27 November 2026</b></span></div></div>
@@ -404,6 +404,7 @@
 <li><div><b>Cek Total Diskon dan Total Setelah Diskon,</b> isi alasan, lalu klik <span class="btn">Ajukan</span>.</div></li>
 <li><div><b>Supervisor mendapat notifikasi,</b> membuka permintaan, lalu klik <span class="btn">Setujui</span> atau <span class="btn">Tolak</span>.</div></li>
 <li><div><b>Setelah disetujui,</b> harga tiap kamar di reservasi berubah sesuai barisnya.</div></li></ol>
+<div class="note warn"><span>CHECK-IN TERKUNCI</span><div>Selama reservasi masih punya permintaan diskon berstatus <span class="st gray">Draft</span> atau <span class="st amber">Menunggu Approval</span>, tombol <span class="btn">Check-In</span> menampilkan peringatan dan tamu <b>belum dapat check-in</b>. Minta supervisor <span class="btn">Setujui</span> atau <span class="btn">Tolak</span>, atau <span class="btn">Batalkan</span> permintaannya bila diskon tidak jadi. Permintaan yang Disetujui, Ditolak, atau Dibatalkan tidak mengunci check-in.</div></div>
 <figure class="shot " style="max-width:1165px"><div class="bar"><span></span><span></span><span></span><code>Front Desk › Permintaan Diskon › Kamar</code></div><a href="img/discount_per_room.jpg" target="_blank"><img src="img/discount_per_room.jpg" width="1165" height="667" loading="lazy" alt="Diskon per kamar"></a><figcaption>Kamar 201 dipotong Rp 50.000/malam (jadi Rp 650.000), kamar 203 dipotong 10% (jadi Rp 630.000), kamar 202 tanpa diskon. Total diskon Rp 360.000.</figcaption></figure>
 <h3>Contoh: beberapa tipe kamar, diskon berbeda</h3>
 <div class="tbl "><table><thead>
@@ -431,7 +432,7 @@
 <h3>Check-in</h3>
 <ol class="steps">
 <li><div><b>Buka reservasi</b> dari <span class="path">Front Desk <i>›</i> Tiba Hari Ini</span>. Status harus Dikonfirmasi.</div></li>
-<li><div><b>Klik <span class="btn">Check-In</span>.</b> Wizard menampilkan kamar; hanya kamar <b>Tersedia</b> yang bisa dipakai.</div></li>
+<li><div><b>Klik <span class="btn">Check-In</span>.</b> Wizard menampilkan kamar; hanya kamar <b>Tersedia</b> yang bisa dipakai. Bila muncul peringatan "belum dapat check-in", masih ada <a href="#diskon">permintaan diskon</a> yang belum disetujui.</div></li>
 <li><div><b>Klik <span class="btn">Check-In Sekarang</span>.</b> Folio dibuat, deposit pindah ke folio, tagihan kamar diposting, kamar jadi Terisi.</div></li>
 <li><div><b>Cetak Registration Card</b> dari <span class="btn">Print</span> › Registration Card untuk ditandatangani tamu.</div></li></ol>
 <h3>Folio tamu</h3>
@@ -799,6 +800,8 @@
 <p>Malam yang sudah Diposting ke folio terkunci. Ubah lewat baris folio atau sebelum diposting.</p></details>
 <details><summary>Diskon tidak mengubah harga.</summary>
 <p>Permintaan diskon harus <b>Disetujui</b> supervisor. Malam yang sudah diposting tidak ikut berubah.</p></details>
+<details><summary>Check-In ditolak: "belum dapat check-in karena masih ada permintaan diskon".</summary>
+<p>Reservasi punya permintaan diskon Draft atau Menunggu Approval (nomornya tertulis di peringatan). Supervisor menyetujui/menolak, atau batalkan permintaannya, lalu klik Check-In lagi.</p></details>
 <details><summary>POS menolak "Tagihan ke Folio Kamar".</summary>
 <p>Pilih Customer = tamu hotel yang sudah check-in (punya folio terbuka).</p></details>
 <details><summary>Struk tidak tercetak (Print Direct).</summary>
