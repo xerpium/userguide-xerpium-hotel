@@ -5,10 +5,10 @@
 <link rel="icon" href="img/xerpium-logo.png">
 <link rel="stylesheet" href="assets/style.css"></head><body>
 <div class="wrap">
-<header class="hero"><div class="tx"><div class="eyebrow">Panduan Pengguna · Versi 3.5</div>
+<header class="hero"><div class="tx"><div class="eyebrow">Panduan Pengguna · Versi 3.6</div>
 <h1>Xerpium Hotel Management<br>Gran Malindo Hotel</h1>
 <p>Panduan lengkap dari awal sampai akhir: setup chart of accounts, pajak, dan produk; master data kamar dan harga; reservasi sampai check-out; housekeeping dan night audit; kasir restoran (POS) dengan tagihan ke kamar; cetak langsung lewat Print Direct; serta jurnal dan laporan.</p>
-<div class="meta"><span>Platform <b>Xerpium</b></span><span>Bab <b>37</b></span><span>Tanggal <b>27 November 2026</b></span></div></div>
+<div class="meta"><span>Platform <b>Xerpium</b></span><span>Bab <b>36</b></span><span>Tanggal <b>1 Desember 2026</b></span></div></div>
 <img src="img/xerpium-logo.png" alt="Xerpium">
 </header>
 <div class="layout">
@@ -29,35 +29,34 @@
 <div class="tg">Front desk</div>
 <a href="#dashboard"><span>11</span>Dashboard hotel</a>
 <a href="#reservasi"><span>12</span>Reservasi</a>
-<a href="#tapechart"><span>13</span>Tape chart</a>
-<a href="#grup"><span>14</span>Grup & allotment</a>
-<a href="#beo"><span>15</span>Banquet Event Order (BEO)</a>
-<a href="#diskon"><span>16</span>Minta diskon per kamar</a>
-<a href="#checkin"><span>17</span>Check-in & folio</a>
-<a href="#checkout"><span>18</span>Check-out & invoice</a>
-<a href="#batal"><span>19</span>Pembatalan & no-show</a>
+<a href="#booking-ota"><span>13</span>Booking OTA (email)</a>
+<a href="#tapechart"><span>14</span>Tape chart</a>
+<a href="#grup"><span>15</span>Grup & allotment</a>
+<a href="#beo"><span>16</span>Banquet Event Order (BEO)</a>
+<a href="#diskon"><span>17</span>Minta diskon per kamar</a>
+<a href="#checkin"><span>18</span>Check-in & folio</a>
+<a href="#checkout"><span>19</span>Check-out & invoice</a>
+<a href="#batal"><span>20</span>Pembatalan & no-show</a>
 <div class="tg">Operasional</div>
-<a href="#housekeeping"><span>20</span>Housekeeping</a>
-<a href="#maintenance"><span>21</span>Maintenance</a>
-<a href="#roomservice"><span>22</span>Room service & F&B (dari hotel)</a>
-<a href="#nightaudit"><span>23</span>Night audit</a>
+<a href="#housekeeping"><span>21</span>Housekeeping</a>
+<a href="#maintenance"><span>22</span>Maintenance</a>
+<a href="#roomservice"><span>23</span>Room service & F&B (dari hotel)</a>
+<a href="#nightaudit"><span>24</span>Night audit</a>
 <div class="tg">POS & restoran</div>
-<a href="#pos-setup"><span>24</span>Setup Point of Sale</a>
-<a href="#pos-transaksi"><span>25</span>Transaksi POS & tagihan ke kamar</a>
-<a href="#printdirect"><span>26</span>Print Direct: host & printer</a>
-<a href="#printdirect-pos"><span>27</span>Print Direct untuk POS & laporan</a>
+<a href="#pos-setup"><span>25</span>Setup Point of Sale</a>
+<a href="#pos-transaksi"><span>26</span>Transaksi POS & tagihan ke kamar</a>
+<a href="#printdirect"><span>27</span>Print Direct: host & printer</a>
+<a href="#printdirect-pos"><span>28</span>Print Direct untuk POS & laporan</a>
 <div class="tg">Akuntansi & laporan</div>
-<a href="#pembayaran"><span>28</span>Deposit, pembayaran & city ledger</a>
-<a href="#komisi"><span>29</span>Komisi travel agent</a>
-<a href="#jurnal"><span>30</span>Jurnal akuntansi otomatis</a>
-<a href="#daily"><span>31</span>Daily transaction (kas & bank harian)</a>
-<a href="#laporan"><span>32</span>Laporan</a>
-<a href="#crm"><span>33</span>CRM forecast otomatis</a>
-<a href="#ota"><span>34</span>Channel manager (OTA)</a>
-<a href="#pr-stok"><span>35</span>Purchase Request: Store atau beli</a>
-<a href="#pembelian"><span>36</span>Pembelian & stok</a>
+<a href="#pembayaran"><span>29</span>Deposit, pembayaran & city ledger</a>
+<a href="#komisi"><span>30</span>Komisi travel agent</a>
+<a href="#jurnal"><span>31</span>Jurnal akuntansi otomatis</a>
+<a href="#daily"><span>32</span>Daily transaction (kas & bank harian)</a>
+<a href="#laporan"><span>33</span>Laporan</a>
+<a href="#pr-stok"><span>34</span>Purchase Request: Store atau beli</a>
+<a href="#pembelian"><span>35</span>Pembelian & stok</a>
 <div class="tg">Referensi</div>
-<a href="#faq"><span>37</span>FAQ & troubleshooting</a>
+<a href="#faq"><span>36</span>FAQ & troubleshooting</a>
 </nav>
 <main>
 <section id="alur" class="sec"><div class="kicker">01 · Dasar</div>
@@ -80,12 +79,11 @@
 <h3>Modul yang dipakai</h3>
 <div class="tbl "><table><thead>
 <tr><th>Modul</th><th>Untuk apa</th><th>Bab</th></tr></thead><tbody>
-<tr><td><b>Hotel Management</b></td><td>Reservasi, tape chart, folio, housekeeping, maintenance, night audit, laporan hotel</td><td>4, 7–23, 28–32</td></tr>
-<tr><td><b>Point of Sale</b></td><td>Kasir restoran; tagihan bisa dibebankan ke folio kamar tamu</td><td>24–25</td></tr>
-<tr><td><b>Print Direct</b></td><td>Cetak struk POS, tiket dapur, dan laporan langsung ke printer lewat HP/tablet Android</td><td>26–27</td></tr>
-<tr><td><b>Accounting</b></td><td>Chart of accounts, pajak Tax & Service 21%, jurnal, invoice, laporan keuangan</td><td>5, 28–32</td></tr>
-<tr><td><b>CRM</b></td><td>Forecast pendapatan dari reservasi (otomatis)</td><td>33</td></tr>
-<tr><td><b>Purchase & Inventory</b></td><td>Purchase request (purchasing memilih ambil dari Store atau beli), pembelian bahan dan stok</td><td>35–36</td></tr></tbody></table></div>
+<tr><td><b>Hotel Management</b></td><td>Reservasi, tape chart, folio, housekeeping, maintenance, night audit, laporan hotel</td><td>4, 7–24, 29–33</td></tr>
+<tr><td><b>Point of Sale</b></td><td>Kasir restoran; tagihan bisa dibebankan ke folio kamar tamu</td><td>25–26</td></tr>
+<tr><td><b>Print Direct</b></td><td>Cetak struk POS, tiket dapur, dan laporan langsung ke printer lewat HP/tablet Android</td><td>27–28</td></tr>
+<tr><td><b>Accounting</b></td><td>Chart of accounts, pajak Tax & Service 21%, jurnal, invoice, laporan keuangan</td><td>5, 29–33</td></tr>
+<tr><td><b>Purchase & Inventory</b></td><td>Purchase request (purchasing memilih ambil dari Store atau beli), pembelian bahan dan stok</td><td>34–35</td></tr></tbody></table></div>
 </section>
 <section id="akses" class="sec"><div class="kicker">02 · Dasar</div>
 <h2>Peran & hak akses</h2>
@@ -106,7 +104,7 @@
 <p>Supaya tiap staf hanya melihat menu yang ia butuhkan, pilih <b>satu peran</b> di bagian <b>Hotel - Peran Departemen</b> pada form pengguna. Hak akses di bawahnya terisi otomatis.</p>
 <div class="tbl"><table><thead><tr><th>Peran</th><th>Menu yang terbuka</th><th>Bisa mengubah</th></tr></thead><tbody>
 <tr><td><b>Direktur / Manager Hotel</b></td><td>Semua aplikasi dengan hak Administrator/Manager: Hotel Management (General Manager), Accounting, Inventory, Purchase, Purchase Request, Point of Sale, Manufacturing, Sales, CRM, HR, Aset, dan lainnya</td><td>Semua data di aplikasi tersebut. Halaman <b>Settings</b> (user &amp; pengaturan sistem, termasuk Pengaturan Hotel) tetap di admin; centang <b>Administration: Settings</b> bila Direktur juga perlu</td></tr>
-<tr><td><b>Front Office</b></td><td>Semua menu Hotel Management (Front Desk, Operasional, Master Data, Channel Manager, Laporan termasuk Laporan Tamu Harian dan City Ledger), kecuali Konfigurasi hotel dan pengaturan OTA</td><td>Reservasi, check-in/out, folio, invoice, deposit, BEO (termasuk Approve), grup, night audit manual, menambah/mengubah data tamu (kontak). <b>Tidak bisa menyetujui diskon</b>: diskon di bawah harga standar menunggu approval Supervisor / Direktur</td></tr>
+<tr><td><b>Front Office</b></td><td>Semua menu Hotel Management (Front Desk termasuk OTA Inbox, Operasional, Master Data, Laporan termasuk Laporan Tamu Harian dan City Ledger), kecuali Konfigurasi hotel dan pengaturan OTA</td><td>Reservasi, check-in/out, folio, invoice, deposit, BEO (termasuk Approve), grup, night audit manual, menambah/mengubah data tamu (kontak). <b>Tidak bisa menyetujui diskon</b>: diskon di bawah harga standar menunggu approval Supervisor / Direktur</td></tr>
 <tr><td><b>Housekeeping</b></td><td>Operasional › Housekeeping &amp; Maintenance; Front Desk › Tape Chart, Reservasi, Tiba Hari Ini, Check-Out Hari Ini, Laporan Tamu Asing (APOA); Laporan Tamu Harian; Purchase Requests</td><td>Housekeeping, Maintenance, Purchase Request. Front Desk <b>hanya lihat</b></td></tr>
 <tr><td><b>Engineering</b></td><td>Sama dengan Housekeeping</td><td>Sama dengan Housekeeping</td></tr>
 <tr><td><b>F&amp;B</b></td><td>Point of Sale, Inventory, Purchase Requests (tanpa menu Hotel)</td><td>Transaksi POS (termasuk tagihan ke folio kamar), stok, Purchase Request</td></tr>
@@ -128,7 +126,7 @@
 <li><div><b>Buka alamat Xerpium hotel di Chrome/Edge,</b> misalnya <code>https://gran-malindo-hotel.xerpium.com</code>.</div></li>
 <li><div><b>Isi Email/Login dan Password,</b> lalu klik <span class="btn">Log in</span>.</div></li>
 <li><div><b>Klik ikon menu (kotak-kotak) di kiri atas</b> untuk membuka daftar aplikasi: <b>Hotel Management</b>, <b>Point of Sale</b>, <b>Accounting</b>, <b>Print Direct</b>, dan lainnya.</div></li>
-<li><div><b>Gunakan menu atas</b> di tiap aplikasi. Di Hotel Management: Dashboard, Front Desk, Operasional, Master Data, Channel Manager, Laporan, Konfigurasi.</div></li></ol>
+<li><div><b>Gunakan menu atas</b> di tiap aplikasi. Di Hotel Management: Dashboard, Front Desk, Operasional, Master Data, Laporan, Konfigurasi.</div></li></ol>
 <figure class="shot " style="max-width:700px"><div class="bar"><span></span><span></span><span></span><code>granmalindo.xerpium.com/xerpium</code></div><a href="img/apps_menu.jpg" target="_blank"><img src="img/apps_menu.jpg" width="700" height="896" loading="lazy" alt="Daftar aplikasi. Hotel Management ada di urutan pertama."></a><figcaption>Daftar aplikasi. Hotel Management ada di urutan pertama.</figcaption></figure>
 <div class="note tip"><span>TIPS</span><div>Nama perusahaan di kanan atas menunjukkan hotel yang sedang aktif. Bila ada beberapa properti, ganti di situ; data yang tampil ikut berganti.</div></div>
 </section>
@@ -319,13 +317,13 @@
 <ol class="steps">
 <li><div><b>Pilih Tamu.</b> Kewarganegaraan (WNI/WNA) dan Kota terisi dari data tamu dan bisa diubah. Pilih <b>WNI</b> untuk mengisi <b>No. KTP</b>, atau <b>WNA</b> untuk mengisi <b>No. Passport</b>. Unggah scan/foto kartu identitas di <b>ID Card</b> (gambar, PDF, atau file lain). Semuanya tersimpan di data tamu, jadi muncul lagi saat tamu menginap berikutnya.</div></li>
 <li><div><b>Isi Tamu Dewasa & Anak,</b> lalu tanggal Check-In dan Check-Out. Jumlah malam terhitung otomatis.</div></li>
-<li><div><b>Sumber Booking & Channel:</b> Walk-In/Telepon/OTA dan Direct/Booking.com/Traveloka. Dipakai di dashboard dan CRM.</div></li>
+<li><div><b>Sumber Booking & Channel:</b> Walk-In/Telepon/OTA dan Direct/Booking.com/Traveloka. Dipakai di dashboard dan laporan. Booking dari email OTA terisi otomatis (bab 13).</div></li>
 <li><div><b>Rate Plan</b> dipilih setelah baris kamar ditambahkan; harga terisi otomatis.</div></li>
 <li><div><b>Travel Agent (opsional):</b> tipe & nilai komisi terisi dari data agen.</div></li>
 <li><div><b>Ditagih ke / City Ledger (opsional):</b> perusahaan yang menanggung tagihan.</div></li>
 <li><div><b>Tab Daftar Kamar:</b> tambah baris per kamar: Tipe Kamar, No. Kamar (boleh nanti saat check-in), Harga/Malam.</div></li>
 <li><div><b>Klik <span class="btn">Konfirmasi</span>.</b> Sistem mengecek kamar tidak bentrok, sisa kamar per tipe, dan restriksi rate plan.</div></li></ol>
-<figure class="shot "><div class="bar"><span></span><span></span><span></span><code>Front Desk › Reservasi › RES/2026/00023</code></div><a href="img/reservation_form.jpg" target="_blank"><img src="img/reservation_form.jpg" width="1350" height="896" loading="lazy" alt="Form reservasi: informasi tamu (WNI/WNA, kota, pax), tanggal, sumber booking, deposit. Tombol Folio dan CRM di atas."></a><figcaption>Form reservasi: informasi tamu (WNI/WNA, kota, pax), tanggal, sumber booking, deposit. Tombol Folio dan CRM di atas.</figcaption></figure>
+<figure class="shot "><div class="bar"><span></span><span></span><span></span><code>Front Desk › Reservasi › RES/2026/00023</code></div><a href="img/reservation_form.jpg" target="_blank"><img src="img/reservation_form.jpg" width="1350" height="896" loading="lazy" alt="Form reservasi: informasi tamu (WNI/WNA, kota, pax), tanggal, sumber booking, deposit. Tombol Folio di atas."></a><figcaption>Form reservasi: informasi tamu (WNI/WNA, kota, pax), tanggal, sumber booking, deposit. Tombol Folio di atas.</figcaption></figure>
 <figure class="shot "><div class="bar"><span></span><span></span><span></span><code>Reservasi › Daftar Kamar</code></div><a href="img/reservation_rooms.jpg" target="_blank"><img src="img/reservation_rooms.jpg" width="1350" height="896" loading="lazy" alt="Tab Daftar Kamar: tiga kamar Deluxe, 3 malam @ Rp 700.000."></a><figcaption>Tab Daftar Kamar: tiga kamar Deluxe, 3 malam @ Rp 700.000.</figcaption></figure>
 <h3>Memilih nomor kamar</h3>
 <p>Pilihan No. Kamar menampilkan status kamar. Kamar Tersedia ada di atas. Kamar Kotor tetap boleh dipilih untuk tanggal mendatang; bila tamu tiba hari ini muncul peringatan dan tugas housekeeping-nya diprioritaskan.</p>
@@ -337,7 +335,42 @@
 <div class="states"><span class="st gray">Draft</span><span class="st blue">Dikonfirmasi</span><span class="st green">Check-In</span><span class="st violet">Check-Out</span><span class="st red">Dibatalkan</span><span class="st amber">No Show</span></div>
 <div class="note tip"><span>TIPS</span><div>Menu <span class="path">Front Desk <i>›</i> Tiba Hari Ini</span> dan <span class="path">Front Desk <i>›</i> Check-Out Hari Ini</span> adalah daftar kerja harian front desk.</div></div>
 </section>
-<section id="tapechart" class="sec"><div class="kicker">13 · Front desk</div>
+<section id="booking-ota" class="sec"><div class="kicker">13 · Front desk</div>
+<h2>Booking OTA (Traveloka, tiket.com, Agoda, …)</h2>
+<p class="lead">Email konfirmasi booking dari OTA dibaca otomatis oleh sistem dan langsung menjadi reservasi. Front office tidak perlu mengetik ulang.</p>
+<h3>Konsepnya</h3>
+<div class="flow"><div class="fstep"><b>1 · OTA kirim email</b><p>Konfirmasi booking dikirim ke email reservasi hotel</p></div><div class="fstep"><b>2 · Masuk OTA Inbox</b><p>Email diambil otomatis; satu email = satu baris</p></div><div class="fstep"><b>3 · Dibaca sistem</b><p>OTA dikenali dari pengirim; tamu, tanggal, tipe kamar, harga, no. booking dibaca</p></div><div class="fstep"><b>4 · Jadi reservasi</b><p>Status Konfirmasi; booking prepaid ditagihkan ke OTA</p></div><div class="fstep"><b>5 · Front office</b><p>Cek, lalu pilih nomor kamar saat check-in</p></div></div>
+<div class="tbl "><table><thead>
+<tr><th>Isi email</th><th>Yang dilakukan sistem</th></tr></thead><tbody>
+<tr><td><b>Booking baru</b></td><td>Membuat reservasi berstatus Konfirmasi. Tamu dicari dari data tamu, dibuat baru bila belum ada.</td></tr>
+<tr><td><b>Pembatalan</b></td><td>Membatalkan reservasinya tanpa biaya pembatalan (OTA yang menagih tamu). Pembatalan yang datang lebih dulu dari booking-nya berstatus <span class="st amber">Menunggu</span> dan dicoba lagi.</td></tr>
+<tr><td><b>Perubahan</b></td><td>Ditandai untuk dicek front office.</td></tr>
+<tr><td><b>Email terkirim dua kali</b></td><td>Tidak membuat reservasi kedua: no. booking OTA unik per OTA.</td></tr></tbody></table></div>
+<p>OTA yang sudah bisa dibaca: <b>Traveloka</b>, <b>tiket.com</b> (harga dari PDF e-voucher), <b>Agoda</b>, <b>KlikNBook</b>, dan <b>MG Bedbank</b> (voucher PDF berupa gambar dibaca dengan OCR).</p>
+<div class="note info"><span>INFO</span><div>Booking OTA tetap dibuat walau tipe kamarnya penuh, karena OTA sudah menjualnya. Reservasinya ditandai <b>perlu dicek</b> (overbooking) dan penanggung jawab OTA mendapat to-do.</div></div>
+<h3>Setup (sekali, oleh admin / akunting)</h3>
+<ol class="steps">
+<li><div><b>Hubungkan email reservasi hotel ke OTA Inbox:</b> <span class="path">Settings <i>›</i> Technical <i>›</i> Incoming Mail Servers</span> › <span class="btn">New</span>, isi server IMAP kotak email reservasi, lalu pada <b>Create a New Record</b> pilih <b>OTA Inbox</b>. Email baru diambil berkala dan dibaca otomatis tiap 5 menit.</div></li>
+<li><div><b>Atur tiap OTA</b> di <span class="path">Master Data <i>›</i> OTA Channel</span>: <b>Email Pengirim</b> (alamat email OTA; awali dengan <code>@</code> untuk satu domain), <b>Kontak OTA</b> (travel agent yang ditagih), <b>Pembayaran Default</b> (Ditagih ke OTA / Dibayar tamu di hotel), <b>Pakai Harga dari Email</b>, <b>Harga Email = Harga Net</b>, dan <b>Penanggung Jawab</b>.</div></li>
+<li><div><b>Isi Pemetaan Kamar:</b> nama kamar di email OTA (cukup bagian depannya, mis. "Deluxe") dan tipe kamar hotelnya.</div></li>
+<li><div><b>Email yang diteruskan staf</b> (forward): isi <b>Email Penerus Booking OTA</b> di Pengaturan Hotel, supaya email yang di-forward dari alamat itu tetap dikenali OTA-nya.</div></li></ol>
+<figure class="shot "><div class="bar"><span></span><span></span><span></span><code>Master Data › OTA Channel › Agoda</code></div><a href="img/ota_channel_agoda.jpg" target="_blank"><img src="img/ota_channel_agoda.jpg" width="1350" height="896" loading="lazy" alt="OTA Channel Agoda: email pengirim @agoda.com, kontak OTA, pembayaran default Ditagih ke OTA (City Ledger), harga dari email."></a><figcaption>OTA Channel Agoda: email pengirim @agoda.com, kontak OTA, pembayaran default Ditagih ke OTA (City Ledger), harga dari email.</figcaption></figure>
+<figure class="shot "><div class="bar"><span></span><span></span><span></span><code>Master Data › OTA Channel › Agoda › Pemetaan Kamar</code></div><a href="img/ota_channel_mapping.jpg" target="_blank"><img src="img/ota_channel_mapping.jpg" width="1350" height="896" loading="lazy" alt="Pemetaan kamar: Superior → Superior Room, Deluxe → Deluxe Room, Suite → Suite Room, dan seterusnya."></a><figcaption>Pemetaan kamar: Superior → Superior Room, Deluxe → Deluxe Room, Suite → Suite Room, dan seterusnya.</figcaption></figure>
+<div class="note warn"><span>PENTING</span><div>Email dengan nama kamar yang belum dipetakan berstatus <b>Error</b>. Tambahkan pemetaannya, lalu buka email itu di OTA Inbox dan klik <span class="btn">Proses</span>.</div></div>
+<h3>Sehari-hari di front office</h3>
+<ol class="steps">
+<li><div><b>Buka <span class="path">Front Desk <i>›</i> OTA Inbox</span>.</b> Status email: <span class="st gray">Diterima</span> belum dibaca, <span class="st green">Selesai</span> sudah jadi reservasi, <span class="st amber">Menunggu</span> pembatalan yang booking-nya belum masuk, <span class="st red">Error</span> gagal dibaca (alasan di kolom Pesan), <b>Diabaikan</b> bukan email booking.</div></li>
+<li><div><b>Buka emailnya</b> untuk melihat <b>Hasil Baca</b> dan isi email. Tombol <span class="btn">Reservasi</span> membuka reservasinya.</div></li>
+<li><div><b>Cek reservasinya:</b> sumber OTA, travel agent, dan <b>Ditagih ke (City Ledger)</b> = OTA untuk <b>Kamar &amp; paket saja</b>. Tamu hanya membayar tagihan tambahan (restoran, extra bed, dll). Bila ada to-do <b>perlu dicek</b>, periksa harga dan tipe kamar.</div></li>
+<li><div><b>Atur kamar:</b> booking OTA tampil di <span class="path">Tape Chart</span> pada baris <b>Belum ada kamar</b>. Nomor kamar dipilih saat check-in (bab 18).</div></li>
+<li><div><b>Email Error:</b> perbaiki penyebabnya lalu klik <span class="btn">Proses</span>. Email yang bukan booking klik <span class="btn">Abaikan</span>.</div></li></ol>
+<figure class="shot "><div class="bar"><span></span><span></span><span></span><code>Front Desk › OTA Inbox</code></div><a href="img/ota_inbox_list.jpg" target="_blank"><img src="img/ota_inbox_list.jpg" width="1350" height="400" loading="lazy" alt="OTA Inbox: email booking dari tiket.com, Agoda, dan Traveloka, semuanya Selesai dan sudah punya reservasi."></a><figcaption>OTA Inbox: email booking dari tiket.com, Agoda, dan Traveloka, semuanya Selesai dan sudah punya reservasi.</figcaption></figure>
+<figure class="shot "><div class="bar"><span></span><span></span><span></span><code>Front Desk › OTA Inbox › Agoda Booking ID 2064841855</code></div><a href="img/ota_inbox_form.jpg" target="_blank"><img src="img/ota_inbox_form.jpg" width="1350" height="896" loading="lazy" alt="Email Agoda: jenis Booking Baru, no. booking OTA, reservasi RES/2026/00002, dan hasil baca (nama tamu, tanggal, kamar)."></a><figcaption>Email Agoda: jenis Booking Baru, no. booking OTA, reservasi RES/2026/00002, dan hasil baca (nama tamu, tanggal, kamar).</figcaption></figure>
+<figure class="shot "><div class="bar"><span></span><span></span><span></span><code>Front Desk › Reservasi › RES/2026/00002</code></div><a href="img/ota_reservation_cityledger.jpg" target="_blank"><img src="img/ota_reservation_cityledger.jpg" width="1350" height="896" loading="lazy" alt="Reservasi dari Agoda: travel agent Agoda, komisi 0% (harga net), city ledger ditagih ke Agoda untuk kamar &amp; paket, 1 Superior Room."></a><figcaption>Reservasi dari Agoda: travel agent Agoda, komisi 0% (harga net), city ledger ditagih ke Agoda untuk kamar &amp; paket, 1 Superior Room.</figcaption></figure>
+<figure class="shot "><div class="bar"><span></span><span></span><span></span><code>Front Desk › Tape Chart</code></div><a href="img/ota_tapechart_unassigned.jpg" target="_blank"><img src="img/ota_tapechart_unassigned.jpg" width="1350" height="420" loading="lazy" alt="Tape Chart: booking OTA hari ini di baris Belum ada kamar, menunggu nomor kamar saat check-in."></a><figcaption>Tape Chart: booking OTA hari ini di baris Belum ada kamar, menunggu nomor kamar saat check-in.</figcaption></figure>
+<div class="note tip"><span>TIPS</span><div>Saat check-out, tagihan kamar masuk invoice ke OTA (city ledger) dan tagihan tambahan ke tamu. Pembayaran dari OTA dicatat di Accounting saat transfernya masuk (bab 29).</div></div>
+</section>
+<section id="tapechart" class="sec"><div class="kicker">14 · Front desk</div>
 <h2>Tape chart</h2>
 <p class="lead">Melihat ketersediaan dan memindah reservasi dengan drag.</p>
 <p>Buka <span class="path">Front Desk <i>›</i> Tape Chart</span>. Baris = kamar, kolom = tanggal. Angka di baris tipe kamar = sisa kamar per malam.</p>
@@ -350,7 +383,7 @@
 <tr><td>Extend / persingkat</td><td>Tarik ujung kanan blok</td><td>Tanggal check-out berubah</td></tr></tbody></table></div>
 <div class="note info"><span>INFO</span><div>Pindah kamar tamu in-house lewat tape chart tidak mengubah harga (dianggap upgrade gratis). Untuk upgrade berbayar, ubah harga lewat front office/supervisor.</div></div>
 </section>
-<section id="grup" class="sec"><div class="kicker">14 · Front desk</div>
+<section id="grup" class="sec"><div class="kicker">15 · Front desk</div>
 <h2>Grup & allotment</h2>
 <p>Untuk rombongan, MICE, dan travel agent. Buka <span class="path">Front Desk <i>›</i> Grup & Allotment</span>.</p>
 <ol class="steps">
@@ -362,7 +395,7 @@
 <li><div><b>Rilis</b> — setelah cut-off kamar yang tidak terisi dilepas otomatis, atau manual dengan <span class="btn">Rilis Sisa Blok</span>.</div></li></ol>
 <figure class="shot narrow"><div class="bar"><span></span><span></span><span></span><code>Front Desk › Grup & Allotment</code></div><a href="img/old_group_form.png" target="_blank"><img src="img/old_group_form.png" width="800" height="715" loading="lazy" alt="Grup dengan blok kamar, batas rilis, dan master bill."></a><figcaption>Grup dengan blok kamar, batas rilis, dan master bill.</figcaption></figure>
 </section>
-<section id="beo" class="sec"><div class="kicker">15 · Front desk</div>
+<section id="beo" class="sec"><div class="kicker">16 · Front desk</div>
 <h2>Banquet Event Order (BEO)</h2>
 <p class="lead">BEO adalah lembar kerja event (meeting, wedding, gathering) yang dibagikan ke semua departemen: jadwal makan untuk Kitchen &amp; Restaurant, rincian paket untuk FO/Cashier/Accounting, persiapan banquet, dan instruksi FO, Housekeeping, Engineering, serta Security.</p>
 <div class="flow"><div class="fstep"><b>1 · Sales buat BEO</b><p>Instansi, tanggal, venue, pax, paket</p></div><div class="fstep"><b>2 · Ajukan</b><p>Venue dicek bentrok</p></div><div class="fstep"><b>3 · Approve</b><p>F&amp;B Manager / FO Spv</p></div><div class="fstep"><b>4 · Acknowledge</b><p>Chief Accounting; To-Do ke tiap departemen</p></div><div class="fstep"><b>5 · Cetak &amp; jalan</b><p>PDF BEO dibagikan, event berjalan</p></div></div>
@@ -394,7 +427,7 @@
 <div class="note info"><span>MASTER BILL</span><div>Jika <b>Satu Invoice (Master Bill)</b> dicentang dan tamu rombongan di-check-in lewat Grup &amp; Allotment, tagihan kamar <b>tidak</b> ditagih per kamar saat check-out. Semua folio kamar ikut masuk Invoice Event, jadi instansi menerima satu invoice saja. Biaya pribadi tamu (minibar, laundry) tetap ditagih ke tamu. Invoice Event baru bisa dibuat setelah semua kamar check-out.</div></div>
 <figure class="shot"><div class="bar"><span></span><span></span><span></span><code>BEO › Tagihan</code></div><a href="img/beo_tagihan.jpg" target="_blank"><img src="img/beo_tagihan.jpg" width="1350" height="732" loading="lazy" alt="Tab Tagihan BEO 0004: 8 baris paket per pax dengan akun pendapatan 500.1, 500.2, 500.6; total Rp 31.265.000, DP 30%."></a><figcaption>Tab Tagihan BEO 0004: 8 baris paket per pax dengan akun pendapatan 500.1, 500.2, 500.6; total Rp 31.265.000, DP 30%.</figcaption></figure>
 </section>
-<section id="diskon" class="sec"><div class="kicker">16 · Front desk</div>
+<section id="diskon" class="sec"><div class="kicker">17 · Front desk</div>
 <h2>Minta diskon per kamar</h2>
 <p class="lead">Diskon kamar dengan persetujuan supervisor. Setiap kamar bisa punya diskon sendiri: persen atau rupiah per malam.</p>
 <p>Front office boleh menawarkan harga di bawah harga standar, tetapi harga baru berlaku setelah disetujui <b>Supervisor / Duty Manager</b>.</p>
@@ -427,7 +460,7 @@
 <div class="note warn"><span>PENTING</span><div>Malam yang sudah diposting ke folio tidak ikut berubah. Ajukan diskon <b>sebelum check-in</b> bila posting tagihan kamar diatur "Saat check-in". Diskon yang melebihi harga standar (atau lebih dari 100%) ditolak.</div></div>
 <div class="note info"><span>INFO</span><div>Kolom <b>Perlu Approval</b> menandai kamar yang diskonnya di atas batas "Diskon Tanpa Approval (%)". Kolom <b>Diskon Efektif (%)</b> bisa dimunculkan dari ikon ⇄ di tabel.</div></div>
 </section>
-<section id="checkin" class="sec"><div class="kicker">17 · Front desk</div>
+<section id="checkin" class="sec"><div class="kicker">18 · Front desk</div>
 <h2>Check-in & folio</h2>
 <p class="lead">Menerima tamu dan mengelola tagihannya selama menginap.</p>
 <h3>Check-in</h3>
@@ -446,9 +479,9 @@
 <tr><td><span class="btn">Catat Pembayaran</span></td><td>Menerima pembayaran sebagian/penuh kapan saja</td></tr>
 <tr><td><span class="btn">Buat Invoice</span></td><td>Membuat invoice dari folio</td></tr>
 <tr><td><span class="btn">Check-Out</span></td><td>Proses check-out (lihat bab berikutnya)</td></tr></tbody></table></div>
-<div class="note info"><span>INFO</span><div>Tagihan dari POS restoran yang dibebankan ke kamar masuk ke folio sebagai baris <b>[POS …]</b> (lihat bab 25).</div></div>
+<div class="note info"><span>INFO</span><div>Tagihan dari POS restoran yang dibebankan ke kamar masuk ke folio sebagai baris <b>[POS …]</b> (lihat bab 26).</div></div>
 </section>
-<section id="checkout" class="sec"><div class="kicker">18 · Front desk</div>
+<section id="checkout" class="sec"><div class="kicker">19 · Front desk</div>
 <h2>Check-out & invoice</h2>
 <p class="lead">Pembayaran akhir, invoice, dan kwitansi.</p>
 <ol class="steps">
@@ -462,7 +495,7 @@
 <figure class="shot "><div class="bar"><span></span><span></span><span></span><code>Accounting › Invoices › INV/2026/00007</code></div><a href="img/invoice_form.jpg" target="_blank"><img src="img/invoice_form.jpg" width="1350" height="896" loading="lazy" alt="Invoice dari folio: satu baris produk paket &quot;Kamar + Sarapan&quot; untuk tamu Pak Jibet."></a><figcaption>Invoice dari folio: satu baris produk paket "Kamar + Sarapan" untuk tamu Pak Jibet.</figcaption></figure>
 <div class="note ok"><span>HASIL</span><div>Folio otomatis menjadi <b>Lunas</b> setelah semua invoicenya lunas. Bila folio punya <b>Ditagih ke</b>, terbentuk dua invoice: ke perusahaan (city ledger) dan ke tamu.</div></div>
 </section>
-<section id="batal" class="sec"><div class="kicker">19 · Front desk</div>
+<section id="batal" class="sec"><div class="kicker">20 · Front desk</div>
 <h2>Pembatalan & no-show</h2>
 <ol class="steps">
 <li><div><b>Klik <span class="btn">Batalkan</span> atau <span class="btn">No Show</span> di reservasi.</b> Wizard menampilkan kebijakan, deposit, dan biaya sesuai kebijakan.</div></li>
@@ -471,7 +504,7 @@
 <figure class="shot narrow"><div class="bar"><span></span><span></span><span></span><code>Reservasi › Batalkan</code></div><a href="img/old_cancel_wizard.png" target="_blank"><img src="img/old_cancel_wizard.png" width="800" height="500" loading="lazy" alt="Wizard pembatalan: biaya malam pertama karena sudah lewat masa batal gratis."></a><figcaption>Wizard pembatalan: biaya malam pertama karena sudah lewat masa batal gratis.</figcaption></figure>
 <div class="note warn"><span>PENTING</span><div>Bila deposit lebih besar dari biaya, sistem membuat to-do <b>Refund deposit</b>. Kembalikan selisihnya lewat pembayaran keluar di Accounting.</div></div>
 </section>
-<section id="housekeeping" class="sec"><div class="kicker">20 · Operasional</div>
+<section id="housekeeping" class="sec"><div class="kicker">21 · Operasional</div>
 <h2>Housekeeping</h2>
 <p class="lead">Jadwal kebersihan kamar.</p>
 <p>Buka <span class="path">Operasional <i>›</i> Housekeeping</span>. Jadwal harian dibuat otomatis setiap pagi: kamar Kotor mendapat pembersihan check-out (prioritas), kamar Terisi mendapat pembersihan harian.</p>
@@ -482,7 +515,7 @@
 <li><div><b>Per kamar:</b> <span class="btn">Mulai</span> → <span class="btn">Selesai</span> (→ <span class="btn">Inspeksi</span> bila wajib inspeksi).</div></li>
 <li><div><b>Kamar kembali Tersedia</b> begitu tugasnya selesai/diinspeksi.</div></li></ol>
 </section>
-<section id="maintenance" class="sec"><div class="kicker">21 · Operasional</div>
+<section id="maintenance" class="sec"><div class="kicker">22 · Operasional</div>
 <h2>Maintenance</h2>
 <p>Buka <span class="path">Operasional <i>›</i> Maintenance</span>, klik <span class="btn">New</span>.</p>
 <ol class="steps">
@@ -492,7 +525,7 @@
 <li><div><b>Isi penyelesaian, klik <span class="btn">Selesai</span> —</b> kamar kembali Tersedia.</div></li></ol>
 <figure class="shot "><div class="bar"><span></span><span></span><span></span><code>Operasional › Maintenance</code></div><a href="img/maintenance_list.jpg" target="_blank"><img src="img/maintenance_list.jpg" width="1350" height="250" loading="lazy" alt="Work order MNT/2026/00001 kamar 101, corrective, selesai."></a><figcaption>Work order MNT/2026/00001 kamar 101, corrective, selesai.</figcaption></figure>
 </section>
-<section id="roomservice" class="sec"><div class="kicker">22 · Operasional</div>
+<section id="roomservice" class="sec"><div class="kicker">23 · Operasional</div>
 <h2>Room service & F&B (dari hotel)</h2>
 <p>Untuk pesanan yang dicatat front office (bukan lewat kasir POS). Buka <span class="path">Operasional <i>›</i> Room Service & F&B</span>, klik <span class="btn">New</span>.</p>
 <ol class="steps">
@@ -500,9 +533,9 @@
 <li><div><b>Pilih Tipe Layanan</b> (F&B, Laundry, Spa, Transport, …) dan tambah item.</div></li>
 <li><div><b><span class="btn">Konfirmasi</span>, kabari dapur/laundry,</b> lalu <span class="btn">Terkirim</span> setelah diantar.</div></li>
 <li><div><b><span class="btn">Post ke Folio</span> —</b> tagihan masuk folio dan ikut invoice saat check-out.</div></li></ol>
-<div class="note tip"><span>TIPS</span><div>Untuk restoran dengan kasir, gunakan POS dan metode bayar <b>Tagihan ke Folio Kamar</b> (bab 25). Tiket dapur bisa dicetak otomatis lewat Print Direct.</div></div>
+<div class="note tip"><span>TIPS</span><div>Untuk restoran dengan kasir, gunakan POS dan metode bayar <b>Tagihan ke Folio Kamar</b> (bab 26). Tiket dapur bisa dicetak otomatis lewat Print Direct.</div></div>
 </section>
-<section id="nightaudit" class="sec"><div class="kicker">23 · Operasional</div>
+<section id="nightaudit" class="sec"><div class="kicker">24 · Operasional</div>
 <h2>Night audit</h2>
 <p>Night audit berjalan otomatis setiap malam (sekitar 01:30) untuk tanggal bisnis kemarin. Supervisor bisa menjalankannya manual di <span class="path">Operasional <i>›</i> Night Audit</span>.</p>
 <figure class="shot "><div class="bar"><span></span><span></span><span></span><code>Operasional › Night Audit</code></div><a href="img/night_audit_form.jpg" target="_blank"><img src="img/night_audit_form.jpg" width="1350" height="440" loading="lazy" alt="Hasil night audit 12/11/2026: malam diposting, pendapatan kamar, 5 kamar terisi, 0 no-show."></a><figcaption>Hasil night audit 12/11/2026: malam diposting, pendapatan kamar, 5 kamar terisi, 0 no-show.</figcaption></figure>
@@ -511,7 +544,7 @@
 <li><div><b>Tandai no-show</b> reservasi terkonfirmasi yang tidak datang, dengan biaya sesuai kebijakan.</div></li>
 <li><div><b>Simpan rekap</b> malam diposting, pendapatan kamar, kamar terisi, daftar no-show.</div></li></ol>
 </section>
-<section id="pos-setup" class="sec"><div class="kicker">24 · POS & restoran</div>
+<section id="pos-setup" class="sec"><div class="kicker">25 · POS & restoran</div>
 <h2>Setup Point of Sale</h2>
 <p class="lead">Konfigurasi kasir restoran dan metode pembayaran.</p>
 <p>Kasir restoran memakai aplikasi <b>Point of Sale</b>. Database sudah punya satu POS: <b>Restoran Gran Malindo</b>.</p>
@@ -532,12 +565,12 @@
 <div class="tbl "><table><thead>
 <tr><th>Pengaturan</th><th>Keterangan</th></tr></thead><tbody>
 <tr><td>Is a Bar/Restaurant</td><td>Aktifkan bila memakai denah meja & kirim order ke dapur</td></tr>
-<tr><td>Preparation Printers</td><td>Printer dapur/bar (bisa Print Direct, bab 27)</td></tr>
-<tr><td>Print Direct Receipt Printer</td><td>Printer struk kasir lewat Android (bab 27)</td></tr>
+<tr><td>Preparation Printers</td><td>Printer dapur/bar (bisa Print Direct, bab 28)</td></tr>
+<tr><td>Print Direct Receipt Printer</td><td>Printer struk kasir lewat Android (bab 28)</td></tr>
 <tr><td>Automatic Receipt Printing</td><td>Struk tercetak otomatis setelah bayar</td></tr></tbody></table></div>
 <div class="note info"><span>INFO</span><div>Beberapa pengaturan hanya bisa diubah saat sesi POS ditutup. Tutup sesi dulu bila muncul pesan kuning "A session is currently opened".</div></div>
 </section>
-<section id="pos-transaksi" class="sec"><div class="kicker">25 · POS & restoran</div>
+<section id="pos-transaksi" class="sec"><div class="kicker">26 · POS & restoran</div>
 <h2>Transaksi POS & tagihan ke kamar</h2>
 <p class="lead">Kasir restoran dan pembebanan ke kamar tamu.</p>
 <ol class="steps">
@@ -554,7 +587,7 @@
 <div class="note warn"><span>PENTING</span><div>Tagihan ke kamar hanya bisa untuk tamu yang <b>sudah check-in</b> (punya folio terbuka). Bila customer belum dipilih atau tamu tidak punya folio terbuka, POS menolak pembayaran.</div></div>
 <div class="note ok"><span>HASIL</span><div>Pesanan masuk folio sebagai baris <b>[POS …]</b>. Saat check-out, baris ini tidak ditagih dua kali: pembayaran tamu direkonsiliasi dengan piutang POS.</div></div>
 </section>
-<section id="printdirect" class="sec"><div class="kicker">26 · POS & restoran</div>
+<section id="printdirect" class="sec"><div class="kicker">27 · POS & restoran</div>
 <h2>Print Direct: host & printer</h2>
 <p class="lead">Mencetak langsung ke printer lewat HP/tablet Android.</p>
 <p><b>Print Direct</b> mencetak struk POS, tiket dapur, dan laporan Xerpium langsung ke printer thermal/label lewat HP atau tablet Android. Tidak perlu PC, IoT Box, atau dialog cetak.</p>
@@ -593,7 +626,7 @@
 <p>Printer yang ditambahkan di aplikasi muncul otomatis di <span class="path">Print Direct <i>›</i> Configuration <i>›</i> Printers</span>. Di tab <b>Routing</b>, pilih laporan yang dicetak ke printer itu (misalnya Folio / Bill, Kwitansi Pembayaran).</p>
 <figure class="shot "><div class="bar"><span></span><span></span><span></span><code>Print Direct › Printers</code></div><a href="img/pd_printer_form.jpg" target="_blank"><img src="img/pd_printer_form.jpg" width="1170" height="640" loading="lazy" alt="Form printer Kasir Restoran: perangkat (Bluetooth), format keluaran (ESC/POS 80 mm), dan routing laporan. Tombol Print Test Page menguji jalur Xerpium → HP → printer."></a><figcaption>Form printer Kasir Restoran: perangkat (Bluetooth), format keluaran (ESC/POS 80 mm), dan routing laporan. Tombol Print Test Page menguji jalur Xerpium → HP → printer.</figcaption></figure>
 </section>
-<section id="printdirect-pos" class="sec"><div class="kicker">27 · POS & restoran</div>
+<section id="printdirect-pos" class="sec"><div class="kicker">28 · POS & restoran</div>
 <h2>Print Direct untuk POS & laporan</h2>
 <p class="lead">Struk kasir, tiket dapur, dan laporan langsung ke printer.</p>
 <h3>1. Printer struk POS</h3>
@@ -623,7 +656,7 @@
 <tr><td>Failed</td><td>Gagal; buka tugas untuk melihat error lalu <span class="btn">Retry</span></td></tr>
 <tr><td>Cancelled</td><td>Dibatalkan sebelum tercetak</td></tr></tbody></table></div>
 </section>
-<section id="pembayaran" class="sec"><div class="kicker">28 · Akuntansi & laporan</div>
+<section id="pembayaran" class="sec"><div class="kicker">29 · Akuntansi & laporan</div>
 <h2>Deposit, pembayaran & city ledger</h2>
 <h3>Deposit & pembayaran</h3>
 <ol class="steps">
@@ -639,7 +672,7 @@
 <figure class="shot narrow"><div class="bar"><span></span><span></span><span></span><code>Laporan › City Ledger</code></div><a href="img/old_city_ledger_list.png" target="_blank"><img src="img/old_city_ledger_list.png" width="800" height="300" loading="lazy" alt="Invoice city ledger yang belum lunas."></a><figcaption>Invoice city ledger yang belum lunas.</figcaption></figure>
 <div class="note warn"><span>PENTING</span><div>Isi <b>Limit Kredit Hotel</b> pada data perusahaan. Invoice city ledger ditolak bila piutang perusahaan melebihi limit.</div></div>
 </section>
-<section id="komisi" class="sec"><div class="kicker">29 · Akuntansi & laporan</div>
+<section id="komisi" class="sec"><div class="kicker">30 · Akuntansi & laporan</div>
 <h2>Komisi travel agent</h2>
 <p>Komisi dibuat otomatis saat tamu yang dibawa agen <b>check-out</b>. Buka <span class="path">Laporan <i>›</i> Komisi Travel Agent</span>.</p>
 <figure class="shot "><div class="bar"><span></span><span></span><span></span><code>Laporan › Komisi Travel Agent</code></div><a href="img/agent_commission_list.jpg" target="_blank"><img src="img/agent_commission_list.jpg" width="1350" height="320" loading="lazy" alt="Komisi Travel AAA: satu reservasi persentase 10% (Rp 70.000) dan satu fixed amount (Rp 50.000), sudah ditagihkan."></a><figcaption>Komisi Travel AAA: satu reservasi persentase 10% (Rp 70.000) dan satu fixed amount (Rp 50.000), sudah ditagihkan.</figcaption></figure>
@@ -650,7 +683,7 @@
 <figure class="shot "><div class="bar"><span></span><span></span><span></span><code>Reservasi › Sumber Booking</code></div><a href="img/commission_reservation.jpg" target="_blank"><img src="img/commission_reservation.jpg" width="1600" height="861" loading="lazy" alt="Tipe dan nilai komisi bisa disesuaikan per reservasi."></a><figcaption>Tipe dan nilai komisi bisa disesuaikan per reservasi.</figcaption></figure>
 <div class="note info"><span>INFO</span><div>Persentase dihitung dari pendapatan kamar (malam yang benar-benar dipakai, sebelum pajak). Fixed Amount = tepat nominal yang diisi, sekali per reservasi. Reservasi batal/no-show tidak mendapat komisi.</div></div>
 </section>
-<section id="jurnal" class="sec"><div class="kicker">30 · Akuntansi & laporan</div>
+<section id="jurnal" class="sec"><div class="kicker">31 · Akuntansi & laporan</div>
 <h2>Jurnal akuntansi otomatis</h2>
 <p class="lead">Ke mana uang dan pendapatan tercatat.</p>
 <p>Setiap transaksi hotel menghasilkan jurnal di <span class="path">Accounting <i>›</i> Accounting <i>›</i> Journal Entries</span>. Kode akun di bawah sesuai chart of accounts database ini.</p>
@@ -686,7 +719,7 @@
 </div>
 <div class="note info"><span>INFO</span><div>Biaya pembatalan/no-show dan extra bed masuk ke 500.5 Pendapatan Lain-lain Operasional (kategori Layanan Hotel).</div></div>
 </section>
-<section id="daily" class="sec"><div class="kicker">31 · Akuntansi & laporan</div>
+<section id="daily" class="sec"><div class="kicker">32 · Akuntansi & laporan</div>
 <h2>Daily transaction (kas & bank harian)</h2>
 <p>Untuk mencatat transaksi kas/bank harian di luar hotel (biaya listrik, belanja kecil, setoran) dengan cepat: satu header, banyak baris, satu jurnal per baris. Buka <span class="path">Accounting <i>›</i> Accounting <i>›</i> Daily Transactions</span>.</p>
 <figure class="shot "><div class="bar"><span></span><span></span><span></span><code>Accounting › Daily Transactions › New</code></div><a href="img/daily_transaction_form.jpg" target="_blank"><img src="img/daily_transaction_form.jpg" width="1350" height="896" loading="lazy" alt="Form daily transaction: Target COA, Journal, saldo awal/akhir, dan baris transaksi dengan Contra COA."></a><figcaption>Form daily transaction: Target COA, Journal, saldo awal/akhir, dan baris transaksi dengan Contra COA.</figcaption></figure>
@@ -696,7 +729,7 @@
 <li><div><b>Tambah baris:</b> tanggal, keterangan, jumlah (+ masuk / − keluar), dan Contra COA (akun lawan).</div></li>
 <li><div><b>Klik <span class="btn">Validate</span>.</b> Satu jurnal dibuat per baris. <span class="btn">Import Statement</span> untuk impor mutasi bank.</div></li></ol>
 </section>
-<section id="laporan" class="sec"><div class="kicker">32 · Akuntansi & laporan</div>
+<section id="laporan" class="sec"><div class="kicker">33 · Akuntansi & laporan</div>
 <h2>Laporan</h2>
 <p class="lead">Laporan operasional hotel dan laporan keuangan.</p>
 <h3>1. Laporan Tamu Harian</h3>
@@ -721,32 +754,7 @@
 <p><span class="path">Accounting <i>›</i> Reporting</span>: Profit and Loss, Balance Sheet, Cash Flow, General Ledger, Trial Balance, Aged Partner Balance, Bank/Cash Book. Pilih periode lalu <span class="btn">Print</span>.</p>
 <figure class="shot " style="max-width:826px"><div class="bar"><span></span><span></span><span></span><code>Accounting › Reporting › Profit and Loss</code></div><a href="img/profit_loss_wizard.jpg" target="_blank"><img src="img/profit_loss_wizard.jpg" width="826" height="418" loading="lazy" alt="Pilih tanggal mulai/akhir dan jenis entri, lalu Print."></a><figcaption>Pilih tanggal mulai/akhir dan jenis entri, lalu Print.</figcaption></figure>
 </section>
-<section id="crm" class="sec"><div class="kicker">33 · Akuntansi & laporan</div>
-<h2>CRM forecast otomatis</h2>
-<p>Setiap reservasi otomatis membuat <b>opportunity</b> di CRM, sehingga <span class="path">CRM <i>›</i> Reporting <i>›</i> Forecast</span> terisi tanpa input ulang.</p>
-<figure class="shot "><div class="bar"><span></span><span></span><span></span><code>CRM › Reporting › Forecast</code></div><a href="img/crm_forecast.jpg" target="_blank"><img src="img/crm_forecast.jpg" width="1350" height="896" loading="lazy" alt="Forecast per bulan check-in: setiap kartu = satu reservasi dengan nilai pendapatan dan tag &quot;Reservasi Hotel&quot;."></a><figcaption>Forecast per bulan check-in: setiap kartu = satu reservasi dengan nilai pendapatan dan tag "Reservasi Hotel".</figcaption></figure>
-<div class="tbl "><table><thead>
-<tr><th>Status reservasi</th><th>Tahap CRM</th><th>Probabilitas</th></tr></thead><tbody>
-<tr><td>Draft</td><td>New</td><td>30%</td></tr>
-<tr><td>Dikonfirmasi</td><td>Qualified</td><td>70%</td></tr>
-<tr><td>Dikonfirmasi + deposit dibayar</td><td>Proposition</td><td>90%</td></tr>
-<tr><td>Check-In / Check-Out</td><td>Won</td><td>100%</td></tr>
-<tr><td>Dibatalkan / No Show</td><td>Lost (alasan: Reservasi Dibatalkan / No Show)</td><td>0%</td></tr></tbody></table></div>
-<div class="note info"><span>INFO</span><div>Nilai = total reservasi, tanggal closing = tanggal check-in, partner = travel agent / perusahaan / tamu, sumber = channel OTA atau sumber booking. Tombol <span class="btn">CRM</span> di reservasi membuka opportunity-nya.</div></div>
-</section>
-<section id="ota" class="sec"><div class="kicker">34 · Akuntansi & laporan</div>
-<h2>Channel manager (OTA)</h2>
-<p>Menghubungkan ketersediaan, harga, dan booking dengan OTA (Booking.com, Traveloka, Agoda, …) lewat <b>Channex</b>.</p>
-<ol class="steps">
-<li><div><b>Buka <span class="path">Channel Manager <i>›</i> Channel Connection</span>, klik <span class="btn">New</span>.</b></div></li>
-<li><div><b>Isi Environment</b> (Staging untuk uji, Production untuk live), API Key, dan Channex Property ID.</div></li>
-<li><div><b>Klik <span class="btn">Test Connection</span>.</b> Status menjadi Connected.</div></li>
-<li><div><b>Daftarkan Webhook URL</b> di Channex (polling tetap jalan sebagai cadangan).</div></li>
-<li><div><b>Petakan tipe kamar & rate plan</b> di bagian Channel Manager pada form Tipe Kamar dan Rate Plan.</div></li></ol>
-<figure class="shot "><div class="bar"><span></span><span></span><span></span><code>Channel Manager › Channel Connection</code></div><a href="img/channel_connection_form.jpg" target="_blank"><img src="img/channel_connection_form.jpg" width="1350" height="680" loading="lazy" alt="Form koneksi Channex: API key, property ID, rate multiplier, webhook, dan status."></a><figcaption>Form koneksi Channex: API key, property ID, rate multiplier, webhook, dan status.</figcaption></figure>
-<div class="note info"><span>INFO</span><div>Booking OTA masuk ke <span class="path">Channel Manager <i>›</i> OTA Bookings</span> dan menjadi reservasi. Booking OTA selalu diterima walau tipe kamar penuh; reservasinya diberi to-do <b>Overbooking OTA</b>.</div></div>
-</section>
-<section id="pr-stok" class="sec"><div class="kicker">35 · Akuntansi & laporan</div>
+<section id="pr-stok" class="sec"><div class="kicker">34 · Akuntansi & laporan</div>
 <h2>Purchase Request: ambil dari Store atau beli</h2>
 <p class="lead">Departemen cukup meminta barang. Setelah permintaan disetujui, <b>Purchasing</b> yang menentukan barang diambil dari Store/Gudang, dibeli, atau keduanya. Yang penting permintaan terpenuhi.</p>
 <div class="flow"><div class="fstep"><b>1 · Requester</b><p>Buat PR: barang, jumlah, Lokasi Departemen</p></div><div class="fstep"><b>2 · Approval 1 &amp; 2</b><p>Approve 1, lalu Approve 2</p></div><div class="fstep"><b>3 · Purchasing</b><p>Proses Permintaan: dari Store dan/atau beli</p></div><div class="fstep"><b>4 · Barang beli</b><p>Diterima di Store, lalu otomatis ditransfer ke departemen</p></div><div class="fstep"><b>5 · Storekeeper</b><p>Validate transfer; PR Done saat semua terpenuhi</p></div></div>
@@ -760,7 +768,7 @@
 <li><div><b>Approval 1</b> mendapat To-Do, membuka PR (filter <b>Menunggu Approval Saya</b>) › <span class="btn">Approve 1</span>. PR lanjut <span class="st amber">Menunggu Approval 2</span> dan <b>Approval 2</b> mendapat To-Do › <span class="btn">Approve 2</span>. Baru setelah itu PR berstatus <b>Approved</b>.</div></li>
 <li><div><b>Purchasing klik <span class="btn">Proses Permintaan</span>.</b> Sistem menyarankan per barang: <b>Dari Store</b> = stok bebas di Store, <b>Dibeli</b> = kekurangannya. Kedua angka <b>boleh diubah</b>, mis. beli 6 kg karena kemasan walau kurangnya 5 kg, atau beli sebagian dulu. Pilih <b>Vendor</b> untuk barang yang dibeli › <span class="btn">Proses</span>.</div></li>
 <li><div>Dalam satu langkah sistem membuat <b>transfer Store → Lokasi Departemen</b> (stok langsung dicadangkan) dan <b>RFQ</b> ke vendor dengan jumlah Dibeli. Ringkasan tercatat di chatter, termasuk angka yang diubah dari saran (<i>saran …</i>). PR menjadi <b>In Progress</b>.</div></li>
-<li><div><b>Purchasing</b> melanjutkan RFQ seperti biasa (bab 36): <span class="btn">Confirm Order</span>. Barang dari vendor <b>diterima di Store</b> dulu, jadi tercatat di kartu stok. Begitu penerimaan di-<span class="btn">Validate</span>, sistem <b>otomatis membuat transfer Store → Lokasi Departemen</b> untuk yang masih ditunggu departemen. Kelebihan beli tetap di Store.</div></li>
+<li><div><b>Purchasing</b> melanjutkan RFQ seperti biasa (bab 35): <span class="btn">Confirm Order</span>. Barang dari vendor <b>diterima di Store</b> dulu, jadi tercatat di kartu stok. Begitu penerimaan di-<span class="btn">Validate</span>, sistem <b>otomatis membuat transfer Store → Lokasi Departemen</b> untuk yang masih ditunggu departemen. Kelebihan beli tetap di Store.</div></li>
 <li><div><b>Storekeeper</b> membuka smart button <b>Transfer ke Departemen</b> (atau <span class="path">Inventory <i>›</i> Operations <i>›</i> Transfers</span>) › siapkan barang › <span class="btn">Validate</span>. Stok pindah dari Store ke departemen.</div></li>
 <li><div>Kolom <b>Diterima Departemen</b> dan <b>Status Pemenuhan</b> di baris PR ikut terisi. Jika semua baris <b>Terpenuhi</b>, PR otomatis <b>Done</b>. Bila masih ada sisa (beli sebagian), purchasing klik <span class="btn">Proses Permintaan</span> lagi untuk sisanya.</div></li></ol>
 <figure class="shot"><div class="bar"><span></span><span></span><span></span><code>Purchase Request › Proses Permintaan</code></div><a href="img/pr_proses_permintaan_wizard.jpg" target="_blank"><img src="img/pr_proses_permintaan_wizard.jpg" width="1350" height="732" loading="lazy" alt="Proses Permintaan PR00003 (Bar): Es Batu diminta 20, ada 10 di Store, saran 10 dari Store dan 10 dibeli; Sirup dan Kopi Bubuk cukup dari Store."></a><figcaption>Proses Permintaan PR00003 (Bar): Es Batu diminta 20, ada 10 di Store, saran 10 dari Store dan 10 dibeli; Sirup dan Kopi Bubuk cukup dari Store.</figcaption></figure>
@@ -781,7 +789,7 @@
 <div class="note tip"><span>TIPS</span><div>Tombol <span class="btn">Create RFQ</span> bawaan tetap ada (mis. untuk menambah ke RFQ yang sudah ada). Jumlahnya otomatis hanya sisa yang belum diambil dari Store atau dibeli.</div></div>
 <div class="note info"><span>SETUP</span><div>Lokasi departemen baru: <span class="path">Inventory <i>›</i> Configuration <i>›</i> Locations</span> › <span class="btn">New</span>, centang <b>Lokasi Departemen Hotel</b>. Fitur <b>Storage Locations</b> di Inventory Settings harus aktif.</div></div>
 </section>
-<section id="pembelian" class="sec"><div class="kicker">36 · Akuntansi & laporan</div>
+<section id="pembelian" class="sec"><div class="kicker">35 · Akuntansi & laporan</div>
 <h2>Pembelian & stok</h2>
 <ol class="steps">
 <li><div><b>Buat RFQ:</b> <span class="path">Purchase <i>›</i> Orders <i>›</i> Requests for Quotation</span> › <span class="btn">New</span>, pilih supplier, produk, jumlah, harga.</div></li>
@@ -792,7 +800,7 @@
 <figure class="shot narrow"><div class="bar"><span></span><span></span><span></span><code>Purchase › Purchase Orders</code></div><a href="img/old_po_to_approve.png" target="_blank"><img src="img/old_po_to_approve.png" width="800" height="500" loading="lazy" alt="PO di atas limit menunggu approval."></a><figcaption>PO di atas limit menunggu approval.</figcaption></figure>
 <div class="note info"><span>INFO</span><div>Aktifkan approval PO di <span class="path">Purchase <i>›</i> Configuration <i>›</i> Settings</span> › Purchase Order Approval, isi Minimum Amount.</div></div>
 </section>
-<section id="faq" class="sec"><div class="kicker">37 · Referensi</div>
+<section id="faq" class="sec"><div class="kicker">36 · Referensi</div>
 <h2>FAQ & troubleshooting</h2>
 <details><summary>Kamar tidak muncul saat check-in.</summary>
 <p>Hanya kamar <b>Tersedia</b> yang bisa di-check-in. Selesaikan tugas housekeeping/maintenance kamar itu atau cek statusnya di Master Data › Kamar.</p></details>
